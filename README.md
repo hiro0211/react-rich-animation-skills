@@ -44,7 +44,15 @@ TiltCard, SpotlightCard, PixelCard, GlassCard, GooeyNav, Dock, ScrollStack, Anim
 
 ## 🚀 インストール
 
-### 方法1: スキルフォルダにコピー
+### 方法1: Kiro IDEからインストール
+
+Kiro IDEのスキルインストール画面で以下のURLを入力：
+
+```
+https://github.com/hiro0211/react-rich-animation-skills/tree/main/react-rich-animation
+```
+
+### 方法2: スキルフォルダにコピー（Claude Desktop / Claude Code）
 
 ```bash
 # Claude Desktopのスキルフォルダにコピー
@@ -54,14 +62,14 @@ cp -r react-rich-animation ~/.claude/skills/
 cp -r react-rich-animation .claude/skills/
 ```
 
-### 方法2: Git clone
+### 方法3: Git clone
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/react-rich-animation.git
 cp -r react-rich-animation ~/.claude/skills/
 ```
 
-### 方法3: セットアップスクリプトで依存関係をインストール
+### 方法4: セットアップスクリプトで依存関係をインストール
 
 プロジェクトにアニメーションライブラリをインストールする場合：
 
